@@ -4,6 +4,31 @@ title: Changelog
 
 # Changelog <Badge type="tip" text="By Kanochan, AstroNomen, nicocat"/>
 
+## 3.1.0 <Badge type="warning" text="Release candidate" />
+
+Read the [staging and upgrade guide](/en/first-step/upgrade-3-1/) before replacing a 3.0 installation.
+
+### Reading and navigation
+
+- [Search](/en/Sakurairo/Global/#site-search-options) has keyboard-accessible live suggestions, highlighted terms, counts and filters that can combine content types. The full results page shows ten items at a time.
+- [Archives](/en/Sakurairo/Templates/#archive-31) can show dates, categories or both. Existing Timearchive pages keep working. Upgrading refreshes older archive and statistics caches.
+- Dialogs return to their triggers as they close and respect reduced motion. PJAX restores each history entry’s scroll position and reports the current path and query to Baidu Analytics.
+- Native Gutenberg blocks share reading styles with the editor. Existing article links keep the author’s target choice, including links to sections of the same page.
+
+### Publishing
+
+- [15 editor blocks cover 18 shortcodes](/en/Sakurairo/Short-Code/). GitHub cards support custom cache durations. Existing callouts, ShowCards and conversations remain editable. Collapsible sections also work on WordPress 7.0.
+- [Shuoshuo](/en/Sakurairo/Templates/#shuoshuo) has a dedicated timeline, Quick Post, bulk management and an optional navigation shortcut. Avatars follow each post’s author.
+- The [footer player](/en/Sakurairo/Global/#local-library) can read a local audio library, artwork, lyrics and an optional `playlist.json`.
+- [AI annotations](/en/Sakurairo/AI-Annotations/) preserve existing data when a response is incomplete. A truncated section can be retried in two smaller parts.
+
+### Comments and maintenance
+
+- [Comment uploads](/en/Sakurairo/Pages/#image-upload-in-comments) support S.EE and Lsky Pro V2. Enter a new S.EE key to replace SM.MS. Lsky Pro stays on V1 unless you choose V2.
+- Vaptcha now uses V4 and a language selector. Comment levels use approved comments. Private comment text stays out of live suggestions.
+- Friend-link groups with no priority remain visible. Homepage counts refresh after bookmark edits and comment moderation. Formatted view counts add up correctly.
+- Pagination fixes cover the Shuoshuo timeline, Bangumi lists and the dark-mode loading indicator.
+
 ## 3.0.4  
 
 ### New Features  

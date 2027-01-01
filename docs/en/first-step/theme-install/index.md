@@ -4,30 +4,15 @@ title: Installing the Theme
 
 # Installing the Theme
 
-## System Requirements <Badge type="tip" text="April 2025" />
+## System Requirements
 
-::: warning Minimum Requirements:  
-   Nginx/Apache: Versions released after 2020  
-   PHP: Version 8.0 or higher  
-   MySQL: Version 5.6 or higher
-:::
+Sakurairo 3.1 requires WordPress 6.0 or later and PHP 8.0 or later. Check that the PHP extensions GD, mbstring, cURL and OpenSSL are available for image processing, text handling and external services.
 
-::: tip Recommended:  
-   Nginx: Version 1.23.X  
-   PHP: Version 8.2.X  
-   MySQL: Version 8.0.X
-:::
-
-> [!CAUTION]
-> Some theme-related functions rely on GD, mbstring, curl, openssl.
-> Theme will not work or related functions will unavailable without PHP extensions listed above.
+Already using Sakurairo? Follow the [3.1 upgrade guide](/en/first-step/upgrade-3-1/) to keep your settings and test the candidate on staging.
 
 ## Upload and Activate the Theme
 
-::: warning  
-After downloading the theme, unzip the file and rename the extracted folder to **"Sakurairo"**. Then re-compress it into a ZIP archive.  
-(This step is required for versions 2.7.2 and below.)  
-:::
+The 3.1 installation ZIP contains the `Sakurairo/` folder. Upload it directly.
 
 ![Dashboard - Appearance](https://s.nmxc.ltd/sakurairo_wiki/help/1.png)
 

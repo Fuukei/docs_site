@@ -2,7 +2,7 @@
 title: Homepage Options
 ---
 
-# Homepage Options <Badge type="tip" text="v3.0" />
+# Homepage Options <Badge type="warning" text="3.1 RC" />
 
 ## Cover Options
 
@@ -282,5 +282,10 @@ Top badges (date/sticky) and title both get rounded corners here.
 ### Title Font Size  
 Set the font size for post titles (recommended: **16–20px**).
 
-### Show “Shuoshuo” on Home  
-Enable displaying “shuoshuo” (short statuses) on the homepage. (Default: on)
+### Show “Shuoshuo” on Home
+
+Enable this option to mix Shuoshuo with articles in the homepage feed. Each item displays its author’s avatar. You can turn it off and still link to the [separate timeline](/en/Sakurairo/Templates/#shuoshuo).
+
+### Homepage statistics
+
+The site refreshes the cached totals after publishing or removing content, changing approved comment counts or editing bookmarks. View totals use the full count even if individual posts display a compact number such as `2.35k`.

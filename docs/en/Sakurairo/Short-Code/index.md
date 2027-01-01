@@ -2,9 +2,13 @@
 title: Shortcodes
 ---
 
-# Shortcodes <Badge type="tip" text="v3.0" />
+# Shortcodes <Badge type="warning" text="3.1 RC" />
 
-This theme provides several built-in shortcodes you can use in posts and pages:
+Search for **Sakurairo** in the WordPress block inserter. The theme supplies 15 blocks for 18 shortcode names. The **Callout Block** toolbar lets you choose any of the four notice styles below.
+
+You can also paste the examples into a WordPress **Shortcode** block or the classic editor. Existing 3.0.11 callouts, ShowCards and conversations remain editable. Use the block’s **Transform** menu if you want to switch an individual block to dynamic rendering.
+
+Preview native blocks such as headings, tables, quotes and code in the editor and on the post page. A **Preformatted** block preserves the original spacing without adding the code highlighter.
 
 ## Alert Boxes
 
@@ -47,16 +51,11 @@ Hide content behind a toggle:
 
 ## GitHub Repository Card
 
-Insert a GitHub repo summary card:
+Use the owner and repository name or a full GitHub URL. The cache duration is in seconds. It defaults to six hours, with a minimum of five minutes. If GitHub is temporarily unavailable, the card can display the last saved result.
 
-```markdown
-[ghcard path="username/repo"][/ghcard]
-```
-
-Or use a full URL:
-
-```markdown
-[ghcard path="https://github.com/username/repo"][/ghcard]
+```text
+[ghcard path="mirai-mamori/Sakurairo" cache="21600"]
+[ghcard path="https://github.com/mirai-mamori/Sakurairo"]
 ```
 
 ![](/short-code/ghcard.png)
@@ -92,10 +91,10 @@ World
 
 ## Bilibili Video Embed
 
-Embed a Bilibili video by its BV number:
+Use the full BV or av identifier. Separate multiple IDs with spaces.
 
-```markdown
-[vbilibili]BV_NUMBER[/vbilibili]
+```text
+[vbilibili]BV1xx411c7mD[/vbilibili]
 ```
 
 ![](/short-code/bvcode.png)
@@ -113,3 +112,35 @@ Offline example:
 ![steamuser](/short-code/offonline.png)  
 Online example:  
 ![steamuser](/short-code/online.png)
+
+## Checkboxes, labels and progress
+
+```text
+[checkbox inline="true" checked="true"]Check the preview[/checkbox]
+[label color="warning" shape="round"]In review[/label]
+[progressbar color="success" progress="42.5"]Translation[/progressbar]
+```
+
+Checkbox clicks are temporary. Labels support `info`, `warning` and `severe`. Progress values range from 0 to 100.
+
+## Timeline
+
+Use one event per line. Separate the date, title and optional description with `|`. In the Timeline block, enter only the rows and choose a vertical or horizontal layout in the sidebar.
+
+```text
+[timeline layout="vertical" accent="match"]
+April|First draft
+May|Review|Check the mobile layout
+[/timeline]
+```
+
+## Hidden text, dates and literal examples
+
+```text
+[hidden type="blur" tip="Reveal answer"]The answer is 42.[/hidden]
+[post_time format="Y-m-d"]
+[post_modified_time format="Y-m-d H:i"]
+[noshortcode][task]This example stays as text.[/task][/noshortcode]
+```
+
+Hidden text is a visual effect. Anyone can read it in the page HTML. The date blocks use the post’s publication and modification dates. Use **Literal shortcode** to display a shortcode without running it.

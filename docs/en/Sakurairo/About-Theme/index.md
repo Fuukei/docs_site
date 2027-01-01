@@ -2,7 +2,7 @@
 title: About the Theme
 ---
 
-# About the Theme <Badge type="tip" text="v3.0" />
+# About the Theme <Badge type="warning" text="3.1 RC" />
 
 ## Version Info
 
@@ -24,6 +24,8 @@ You can check and update the theme directly from the WordPress dashboard.
 
 ## Resource Control
 
+For [3.1 candidate testing](/en/first-step/upgrade-3-1/), enable local delivery of both key and other frontend resources. If scripts or styles still look outdated, clear the page and browser caches. The visual resource base path is a separate setting.
+
 ### Provide Key Frontend Resources Locally
 
 Enabled by default. Key resources refer to those whose loading performance significantly affects user experience.
@@ -40,7 +42,7 @@ If disabled, third-party dependencies bundled with the theme scripts will be loa
 
 ![](/about_theme/public_cdn.png)
 
-You can choose **wafpro** or **jsDeliver** as the public CDN path for your theme.
+You can choose **wafpro** or **jsDelivr** as the public CDN path for your theme.
 
 ### Visual Resource Path
 

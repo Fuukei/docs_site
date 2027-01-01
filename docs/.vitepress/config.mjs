@@ -14,6 +14,7 @@ const sectionSchema = [
     items: [
       { id: 'wpInstall', slug: 'first-step/wp-install/' },
       { id: 'themeInstall', slug: 'first-step/theme-install/' },
+      { id: 'upgrade31', slug: 'first-step/upgrade-3-1/' },
       { id: 'faq', slug: 'first-step/q&a/' }
     ]
   },
@@ -58,6 +59,7 @@ const localeMessages = {
     pages: {
       wpInstall: '安装 WordPress',
       themeInstall: '安装主题',
+      upgrade31: '升级到 3.1',
       faq: '常见问题',
       preliminary: '初步设置',
       global: '全局设置',
@@ -91,6 +93,7 @@ const localeMessages = {
     pages: {
       wpInstall: 'Install WordPress',
       themeInstall: 'Install Theme',
+      upgrade31: 'Upgrade to 3.1',
       faq: 'FAQ',
       preliminary: 'Preliminary Setup',
       global: 'Global Options',

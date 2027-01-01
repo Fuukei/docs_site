@@ -2,7 +2,7 @@
 title: Global Options
 ---
 
-# Global Options <Badge type="tip" text="v3.0" />
+# Global Options <Badge type="warning" text="3.1 RC" />
 
 ## Appearance Options
 
@@ -150,6 +150,10 @@ Enable a dice 🎲 icon in the navbar to let users randomize the cover image (on
 ### User Menu in Navbar  
 Show the user’s avatar in the navbar; hover to reveal profile links. On mobile, shows in the bookmark bar on non-post pages.
 
+### Shuoshuo shortcut {#quick-post}
+
+Enable **Nav User Menu** and then **Shuoshuo shortcut** in Navigation Menu Options. The shortcut is off by default. Users who can publish posts will see **New Shuoshuo** in the desktop avatar menu and the mobile bookmark menu. It opens [Quick Post](/en/Sakurairo/Templates/#shuoshuo) in the dashboard.
+
 ### Logged-Out Avatar  
 Set the default avatar for guests (square image recommended).
 
@@ -203,6 +207,21 @@ Set the default font or the “A” style font.
 Set the “B” style font.
 
 ## Footer Options
+
+### Local music library {#local-library}
+
+1. Upload audio files you have permission to share to a dedicated folder. MP3, FLAC, M4A, OGG and WAV are supported.
+2. Enable **Use Local Music Library** and set **Local Music Library Path** to the absolute path on your server, for example `/var/www/html/wp-content/bgm`. This works even when the online player is off.
+3. Reload the page and open the footer player. By default it scans subfolders and sorts tracks by path. To play a selection in a specific order, save a `playlist.json` file in the library folder.
+
+```json
+[
+  "spring.mp3",
+  { "file": "live/rain.ogg", "name": "Rain", "artist": "Example" }
+]
+```
+
+Use paths relative to the library folder. The list includes only the named tracks. A matching `spring.lrc` takes priority over embedded lyrics. The player uses embedded artwork first, then a matching image such as `spring.webp`.
 
 ### Footer Music Player  
 Choose a music service under **Global Options → Footer Options → Footer Player**.  
@@ -295,44 +314,29 @@ Specify the endpoint for your random quote service.
 
 ## Site Search Options
 
-#### Navbar Search Toggle  
-Show a search icon in the navbar (mobile shows an inline search bar).
+Open **Global Options → Search Options**. The navigation search icon opens the desktop search panel. On mobile, open the navigation menu and type in the search field. Submit your query to open the full results page.
 
-#### Search Overlay Background  
-Set a background image for the search overlay—leave empty for solid white.  
-![](/global/search-space-image.png)
+### Search filters
 
-### Search Filters  
-Enable a filter panel on the search results page (default: on).  
-Requires “Show Posts” or “Show Pages” to be enabled.
+Enable **Search Filter** to show counts when at least two content types are available. Select one or more types to narrow the results. **All** clears the selection. Each page shows up to ten matches.
 
-![](/global/filter.jpg)
+| Option | Default | Effect |
+| --- | --- | --- |
+| Search Filter | Off | Adds type filters to the results page |
+| Show shuoshuo in search results | On | Includes short status posts alongside regular posts |
+| Show pages in search results | On | Includes pages for users who can search them |
+| Only administrators can search pages | On | Turn off to include pages for visitors |
+| Pinned contents will show at the top of the search results | On | Lists matching sticky posts first |
 
-### Show Posts in Search  
-Toggle inclusion of posts in search results (default: on).
+Enter comma-separated IDs such as `12,34` under **Exclude some content in search results** to omit posts, pages or Shuoshuo from results and suggestions. Find an ID in the editor URL. For example, `post.php?post=1105&action=edit` identifies item `1105`.
 
-### Show Pages in Search  
-Toggle inclusion of pages in search results (default: on).
+### Live Search
 
-### Admin-Only Page Search  
-Restrict page search to administrators (default: off).
+Turn on **Live Search** to see suggestions as you type. The results page works with this switch off. When a suggestion tab has focus, use the left and right arrow keys to change tabs, or Home and End to jump to the first and last tabs. Press Escape to dismiss the panel.
 
-### Sticky Posts First  
-Keep sticky posts at the top of search results (default: on).
-
-### Exclude Specific Content  
-Enter comma-separated IDs to omit from search results (e.g. “12,34”).  
-> **How to find an ID:** In the post/page editor URL:  
-> `…post.php?post=1105&action=edit` → ID is `1105`.
-
-### Real-Time Search  
-Enable live search results in the overlay, with hourly cache refresh (default: off).  
-> Caches via the REST API—cache duration configurable in `api.php`.
-
-![](/global/front_search.jpg)
-
-### Show Comments in Real-Time Search  
-Include comments in live search (default: off). Not recommended on sites with very high comment volume.
+- **Enable Search Content Preview** shows an excerpt where available. Pages appear by title.
+- **Live Search Comment Support** includes approved comments on searchable content. Private comments show a placeholder. Comments are available only in live suggestions.
+- The live index is cached for an hour. If a new post is missing, submit the search to check the full results. If visitors cannot find a page you can see, check the administrator-only setting above.
 
 ## Extra Options
 
@@ -355,13 +359,12 @@ Enable particle background effects. Best used with unified cover/frontend backgr
 
 ### Features
 
-#### PJAX Partial Page Loading  
-Enable PJAX for faster navigation by only reloading changed content.
+#### PJAX Partial Page Loading
 
-> After enabling, page links won’t trigger full page reloads.
+PJAX replaces the main content when you follow internal links. Back and Forward restore the scroll position for each visit, even when the same page appears twice in your history. Dashboard links, downloads and links set to open in a new tab use normal browser navigation.
 
 #### PJAX Persistent Resources  
-Scripts or styles that need reloading each PJAX navigation—enter one URL per line; relative or absolute paths are supported.
+Enter one resource URL per line. The theme accepts relative and absolute URLs for scripts and styles you want to reload after each PJAX navigation.
 
 #### NProgress Loading Bar  
 Show a top-of-page loading bar on navigation.
@@ -371,11 +374,9 @@ Show a top-of-page loading bar on navigation.
 ### Smooth Scrolling  
 Enable smooth scroll behavior site-wide.
 
-### CAPTCHA  
-Enable CAPTCHA on login and admin pages.  
-::: warning
-May conflict with other CAPTCHA plugins. Do not enable both.
-:::
+### CAPTCHA
+
+Use [Other Options](/en/Sakurairo/Others/#login-captcha) to configure login verification. [Comment settings](/en/Sakurairo/Pages/#comment-captcha) have a separate control for guest comments.
 
 #### Pagination Mode on Home  
 Choose between:

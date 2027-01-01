@@ -2,7 +2,7 @@
 title: Templates
 ---
 
-# Templates <Badge type="tip" text="v3.0" />
+# Templates <Badge type="warning" text="3.1 RC" />
 
 This theme offers several page templates. To use one, create a new page in **Dashboard → Pages**, then under **Page Attributes** select your desired template:
 
@@ -24,6 +24,8 @@ This theme offers several page templates. To use one, create a new page in **Das
 ### Sorting Friend Links
 
 To change how links are ordered, go to **Theme Options → Page Options → Template Page Options** and choose your sort mode.
+
+Category priority controls the order of groups. Higher numbers come first. A group with priority `0` appears before any group with no priority. Empty groups and groups without visible links are hidden.
 
 ## Anime-Tracking Template
 
@@ -67,8 +69,20 @@ To change how links are ordered, go to **Theme Options → Page Options → Temp
 
 See the dedicated guide: [Steam Library Template Usage](/en/Sakurairo/Steam/).
 
-## Timeline (Archive) Template
+<span id="timeline-archive-template"></span>
 
-1. Create a new page and select **Timeline (Archive) Template** under **Page Attributes → Template**.  
-2. The page will automatically display your yearly archive timeline:  
-   ![](/templates/timeline_demo.png)
+## Archive Template {#archive-31}
+
+1. Create a page and choose **Archive Template** in the page settings. If your site already has a Timearchive page from 3.0.2 or 3.0.4, keep the existing page and its URL. The theme also recognizes `user/page-timearchive.php`.
+2. In **Page Options → Template Page Options → Archive Template Settings**, choose **Show Date Archive** and **Show Category Archive** independently. Both start enabled.
+3. Open a year or category card to browse posts by month. Category cards preview up to five recent posts. With JavaScript disabled, a card links to the corresponding WordPress archive.
+
+If both switches are off, the page displays its own content or an empty state. With a section enabled, administrators can click **Refresh Archive** at the bottom to rebuild stale data. The archive lists published posts. Shuoshuo has its own timeline.
+
+## Shuoshuo timeline {#shuoshuo}
+
+Open **Shuoshuo → Quick Post** in the WordPress dashboard. Add text, up to nine image URLs, or both. Use **Manage Shuoshuo** for quick edits or bulk deletion.
+
+Add the archive URL to your navigation menu. With pretty permalinks it is normally `/shuoshuo/` under your site address. The page groups posts by month and loads ten at a time. If it returns 404 after setup, save **Settings → Permalinks** once and try again.
+
+The [optional Quick Post shortcut](/en/Sakurairo/Global/#quick-post) is for authors. Visitors can open the timeline without that shortcut.

@@ -1,7 +1,7 @@
 ---
 title: 其他设置
 ---
-# 其他设置 <Badge type="tip" text="v3.0" />
+# 其他设置 <Badge type="warning" text="3.1 RC" />
 
 ## 登录界面和仪表盘相关设置
 
@@ -15,6 +15,12 @@ title: 其他设置
 #### 登录界面 Logo
 
 > 设置登录界面 Logo 图片 URL（登录表单顶部的logo）
+
+#### 登录验证码 {#login-captcha}
+
+在**其他设置 → 登录界面和仪表盘相关设置**中找到**验证码选项**，可选择主题内置验证码、Vaptcha 或 Cloudflare Turnstile。此项默认关闭。
+
+使用 Vaptcha V4 时，填写站点的 **Vaptcha VID** 和 **Vaptcha KEY**，再通过 **Vaptcha 语言**选择简体中文或英语。旧版的场景选项已改为语言设置，升级后请核对。保存后另开浏览器窗口测试登录。
 
 #### 登录后跳转
 
@@ -88,9 +94,9 @@ google gemini: `https://generativelanguage.googleapis.com/v1beta/openai/chat/com
 
 > 填写您的 ChatGPT API 密钥，您可以访问  [OpenAI 网站](https://platform.openai.com/account/api-keys) 获取您的 API 密钥（获取方式请自行百度）
 
-### ChatGPT Tokens 上限 
+### ChatGPT Tokens 上限
 
-将决定文章摘要、AI注释每分段最大发送的字数上限，请根据您自己的接口规格酌情调整。  
+此设置影响生成摘要时截取的正文长度，以及生成注释时的分段大小，默认值为 `7000`。[文章注释的输出上限](/Sakurairo/AI-Annotations/)单独计算。
 
 ### ChatGPT 文章摘要
 

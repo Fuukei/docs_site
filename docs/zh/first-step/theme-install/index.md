@@ -4,28 +4,15 @@ title: 安装主题
 
 # 安装主题
 
-## 配置要求 <Badge type="tip" text="2025年4月" />
+## 配置要求
 
-::: warning 最低要求：  
-   Nginx/Apache：2020 年之后发行的版本。  
-   PHP：8.0 及以上版本  
-   MySQL：5.6 及以上版本
-:::
-::: tip 推荐：  
-   Nginx：1.23.X 版本  
-   PHP：8.2.X 版本  
-   MySQL：8.0.X 版本
-:::
+Sakurairo 3.1 需要 WordPress 6.0 及以上版本和 PHP 8.0 及以上版本。请确认 PHP 已启用 GD、mbstring、cURL 和 OpenSSL 扩展，供图片处理、文本处理及外部服务使用。
 
-> [!CAUTION]
-> 主题相关功能依赖GD、mbstring、curl、openssl，
-> 未安装以上php拓展将导致主题无法运作或相关功能不可用。  
+已经在使用 Sakurairo？请参阅 [3.1 升级指南](/first-step/upgrade-3-1/)，备份设置并在测试站验证候选版。
 
 ## 上传并启用主题
 
-::: warning   
-下载主题后，请解压并将解压后的主题文件夹重命名为 “Sakurairo” ，然后重新压缩成 ZIP 格式文件（2.7.2及以下版本为必要步骤）。  
-:::
+3.1 安装包已包含 `Sakurairo/` 文件夹，请直接上传 ZIP 文件。
 
 ![仪表盘-外观](https://s.nmxc.ltd/sakurairo_wiki/help/1.png)
 

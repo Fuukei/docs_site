@@ -2,7 +2,7 @@
 title: Other Options
 ---
 
-# Other Options <Badge type="tip" text="v3.0" />
+# Other Options <Badge type="warning" text="3.1 RC" />
 
 ## Login Screen & Dashboard
 
@@ -14,6 +14,12 @@ When enabled, applies the theme’s custom login design.
 
 #### Login Logo  
 > Enter the URL for the logo image displayed above the login form.
+
+#### Login CAPTCHA {#login-captcha}
+
+In **Other Options → Login Screen and Dashboard Related Options**, open **Captcha Selection**. Choose the built-in CAPTCHA, Vaptcha or Cloudflare Turnstile. Verification is off by default.
+
+For Vaptcha V4, enter the site’s **Vaptcha VID** and **Vaptcha KEY**, then choose Simplified Chinese or English under **Vaptcha Language**. When upgrading from an earlier version, review this setting in place of the old scene selector. Save and test sign-in in a separate browser window.
 
 #### Redirect After Login  
 Toggle post-login redirects.  
@@ -75,8 +81,9 @@ google gemini: `https://generativelanguage.googleapis.com/v1beta/openai/chat/com
 ### API Key  
 > Enter your OpenAI API key. Obtain it from your [OpenAI account](https://platform.openai.com/account/api-keys).
 
-### Token Limit  
-Set the maximum tokens per request for summaries and annotations based on your plan.
+### Token Limit
+
+**ChatGPT Max Tokens** sets the input size used when shortening an article for a summary or splitting it into sections for annotations. The default is `7000`. The [annotation response limit](/en/Sakurairo/AI-Annotations/) is separate.
 
 ### Auto-Generate Summaries  
 > When enabled, ChatGPT will create a summary for each post.  

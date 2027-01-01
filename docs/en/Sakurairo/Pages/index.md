@@ -2,7 +2,7 @@
 title: Page Options
 ---
 
-# Page Options <Badge type="tip" text="v3.0" />
+# Page Options <Badge type="warning" text="3.1 RC" />
 
 ## General Options
 
@@ -11,6 +11,10 @@ title: Page Options
 Choose the page typography style:  
 - Default style  
 - GitHub style
+
+### Reading block content
+
+The block editor and the published page share styles for headings, quotes, lists and tables. To keep an article link in the current tab, leave the editor’s **Open in new tab** switch off. An internal link such as `#notes` keeps its original target.
 
 ### Decorative Image  
 The featured image will display on post pages, standalone pages, and category pages.
@@ -69,6 +73,10 @@ Toggle display of avatar, name, signature, last update, etc.
 When enabled, adds next/previous post links below the utility bar.
 
 ## Template Page Options
+
+### Archive Template Settings
+
+**Show Date Archive** and **Show Category Archive** are independent switches. Both start enabled. See [setting up the archive page](/en/Sakurairo/Templates/#archive-31) for the page template, category previews and refresh control.
 
 ### Common  
 #### Template Title Font Size  
@@ -189,18 +197,28 @@ Enable “Persist Location” to reduce requests. Supports multiple languages ba
 ### Private Comments  
 Allow commenters to mark their comment visible only to the site owner.
 
-### Comment CAPTCHA  
-Require “I am not a robot” checkbox for comments.
+### Comment CAPTCHA
+
+Use **Page Comment Area Captcha** to choose the built-in CAPTCHA, Cloudflare Turnstile or Off for guest comments. The default is the built-in CAPTCHA. [Login verification](/en/Sakurairo/Others/#login-captcha) is configured separately.
 
 ### QQ Avatar Encryption  
 Options for redirect, server-side fetch, or parsing.
 
-### Image Upload in Comments  
-Supported: Imgur, SM.MS, Chevereto (self-hosted), Lsky Pro (self-hosted).  
-- Enter **Imgur Client ID**, **SM.MS Token**, **Chevereto Key**, **Lsky Pro Token** as needed.
+### Image Upload in Comments
 
-### Comment Image Proxy  
-Deprecated.
+In **Page Options → Comment-related Options**, select an image host. The upload button appears for signed-in users with the WordPress permission to upload files. Uploads are off by default.
+
+| Host | Setup |
+| --- | --- |
+| S.EE (SM.MS) | Obtain a new [S.EE API key](https://s.ee/user/developers/). The old SM.MS token is not reused. Existing image links stay unchanged. |
+| Lsky Pro V1 | Enter your server’s base URL, without the API path, and a token without the `Bearer` prefix. Existing configurations default to V1. |
+| Lsky Pro V2 | Select V2, enter the server URL and token, and add the numeric **Lsky Pro storage ID** assigned to your user group. |
+| Imgur | Enter the Imgur client ID. |
+| Chevereto | Enter the server address and API v1 key. |
+
+If your Lsky server accepts guest uploads, you can leave its token blank. WordPress still checks your upload permission.
+
+**Maximum image upload size** defaults to 5 MB per image. Select up to ten files at once. Successful images appear in selection order. If one fails, select just that file again. Check the previews before submitting the comment.
 
 ## Comment Email Notifications
 
