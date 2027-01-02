@@ -6,7 +6,7 @@ title: About the Theme
 
 ## Version Info
 
-![Logo and version numbers in the theme dashboard](/about_theme/ver_info.png)
+![Logo and version numbers in the theme dashboard](/about_theme/ver_info-en.png)
 
 This panel shows the logo, theme version and internal version. Several candidate builds can report `3.1.0`, so check the ZIP filename when switching builds.
 
