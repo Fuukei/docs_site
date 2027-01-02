@@ -84,13 +84,15 @@ Enter the URL of a hosted font file (`.ttf`, `.woff`, `.woff2`, etc.).
 
 [Font not applying?](/en/first-step/q&a/#my-custom-images-fonts-etc-are-not-working-what-should-i-do)
 
-#### Google Fonts API URL  
-Override the default Google Fonts CDN URL if desired.
+#### Google Fonts API URL
 
-#### Google Font Names  
-Enter one or more Google Font names (prefixed with `|`, spaces replaced by `+`).  
-> Must match fonts available at [Google Fonts](http://www.googlefonts.cn/).  
-> Example: `|ZCOOL+XiaoWei|Ma+Shan+Zheng`
+The default host is `fonts.googleapis.com`. For a Google Fonts CSS2 mirror, enter the hostname only. Omit the `https://` prefix, path and query parameters.
+
+#### Google Font Names
+
+Copy the family names from [Google Fonts](https://fonts.google.com/). Separate families with `|`. Spaces and `+` signs both work within a name.
+
+Version 3.1 accepts the previous format. For example, `|ZCOOL+XiaoWei|Ma+Shan+Zheng` and `ZCOOL XiaoWei|Ma Shan Zheng` load the same two families.
 
 ## Navigation Menu Options
 

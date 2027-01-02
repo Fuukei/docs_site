@@ -2,7 +2,7 @@
 title: 初步设置
 ---
 
-# 初步设置 <Badge type="tip" text="v3.0" />
+# 初步设置 <Badge type="warning" text="3.1 RC" />
 
 ::: tip 参与交流
 [QQ 群：784229925](https://jq.qq.com/?_wv=1027&k=U5UJjRik) & [Telegram 群:fksakurairo](https://t.me/fksakurairo)
@@ -38,7 +38,7 @@ title: 初步设置
 
 ## 站点 Icon
 
-上传站点 Logo 或填写 URL，浏览器标题中的站点图标将会引用该值
+浏览器标签页使用这里的图标。3.1 的默认图标随主题提供。升级时会保留自定义图标，您也可以上传新文件或填写图片 URL。
 
 ![](https://s.nmxc.ltd/sakurairo_wiki/help/sz5.png)
 

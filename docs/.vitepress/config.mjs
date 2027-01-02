@@ -1,10 +1,10 @@
 import { defineConfig } from 'vitepress';
 
 const DEFAULT_LOCALE = 'zh';
-const LOGO = 'https://s.nmxc.ltd/sakurairo_vision/@3.0/series/login_logo.webp';
+const LOGO = '/sakurairo/3.1/mark.webp';
 
 const sharedHead = [
-  ['link', { rel: 'icon', href: LOGO }],
+  ['link', { rel: 'icon', href: '/sakurairo/3.1/favicon.ico' }],
   // ['script', { src: 'https://cdn.kusu.moe/KFC-Crazy-Thursday/KFC-crazy-thursday-NO-INSERT.js' }]
 ];
 
@@ -83,12 +83,12 @@ const localeMessages = {
     title: 'Fuukei Documentation',
     nav: {
       home: 'Home',
-      demo: 'Use Blog'
+      demo: 'Showcase'
     },
     sections: {
-      gettingStarted: 'Getting Started',
-      themeOptions: 'Theme Options',
-      additionalFeatures: 'Additional Features'
+      gettingStarted: 'Start here',
+      themeOptions: 'Settings',
+      additionalFeatures: 'Features'
     },
     pages: {
       wpInstall: 'Install WordPress',

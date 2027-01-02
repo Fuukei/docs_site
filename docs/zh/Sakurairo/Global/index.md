@@ -116,17 +116,16 @@ title: 全局设置
 > 最后在`字体名称`里填写字体名称即可在主题其他字体设置处填写该字体名称应用该字体样式。
 
 [字体设置无效？](/first-step/q&a/#%E6%88%91%E8%AE%BE%E7%BD%AE%E7%9A%84%E5%9B%BE%E7%89%87%E3%80%81%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AD%97%E4%BD%93%E7%AD%89%E8%B5%84%E6%BA%90%E6%B2%A1%E6%9C%89%E7%94%9F%E6%95%88%E6%80%8E%E4%B9%88%E5%8A%9E)
+
 #### Google 字体 API 地址
 
-就是你觉得谷歌自带的/主题自带的谷歌字体地址不满足你的需要，你可以更换。
+默认值为 `fonts.googleapis.com`。如需使用兼容 Google Fonts CSS2 的镜像，请只填主机名，省略 `https://`、路径和查询参数。
 
 #### Google 字体名称
 
-填写谷歌字体名称，在`iro主题设置`中的`全局设置-字体设置-谷歌字体名称`中设置
+从 [Google Fonts](https://fonts.google.com/) 复制字体名称，用 `|` 分隔多个字体。名称中的空格可以保留，也可以写作 `+`。
 
-> 请确保添加的字体在[谷歌字体库](http://www.googlefonts.cn/)内可被引用，填写字体名称。添加的字体前面必须有“|”。如果引用多个字体，请使用“|”作为分割符，如果字体名称有空格，请用加号替代。
-
-> 例如：|ZCOOL+XiaoWei|Ma+Shan+Zheng
+3.1 兼容原来的写法。例如，已有设置 `|ZCOOL+XiaoWei|Ma+Shan+Zheng` 和 `ZCOOL XiaoWei|Ma Shan Zheng` 会加载相同的两款字体。
 
 ## 导航菜单设置
 

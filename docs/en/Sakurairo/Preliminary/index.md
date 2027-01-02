@@ -2,7 +2,7 @@
 title: Getting Started
 ---
 
-# Getting Started <Badge type="tip" text="v3.0" />
+# Getting Started <Badge type="warning" text="3.1 RC" />
 
 ::: tip Join the Community  
 [QQ Group: 784229925](https://jq.qq.com/?_wv=1027&k=U5UJjRik) & [Telegram: fksakurairo](https://t.me/fksakurairo)  
@@ -38,7 +38,7 @@ Upload or enter the URL of an image to use as the logo in your site’s navigati
 
 ## Site Icon (Favicon)
 
-Upload or enter the URL of your site’s favicon. This appears in browser tabs:  
+This icon appears in browser tabs. Version 3.1 bundles a default icon and preserves your custom icon on upgrade. Upload a file or enter an image URL to change it.
 ![](https://s.nmxc.ltd/sakurairo_wiki/help/sz5.png)
 
 ## Custom Site Keywords & Description

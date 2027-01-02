@@ -4,7 +4,7 @@ title: Upgrading to Sakurairo 3.1
 
 # Upgrading to Sakurairo 3.1 <Badge type="warning" text="Release candidate" />
 
-Use a staging copy of your site for this preview. The [3.1 changelog](/en/Sakurairo/Update-Log/) lists the changes.
+Try the Haruhikage release candidate on a staging copy of your site. The [3.1 changelog](/en/Sakurairo/Update-Log/) lists the changes.
 
 ## Before replacing the theme
 
@@ -22,7 +22,7 @@ Use a staging copy of your site for this preview. The [3.1 changelog](/en/Sakura
 
 ## Install the candidate
 
-1. Enable both local resource options under **About the Theme → Resource Control**. The preview uses versioned URLs and files may be missing from public CDNs.
+1. Enable both local resource options under **About the Theme → Resource Control**. The preview uses versioned URLs and files may be missing from public CDNs. If icons or emoji still fail to load, check the separate [visual resource path](/en/Sakurairo/About-Theme/#visual-resource-path).
 2. Go to **Appearance → Themes → Add New → Upload Theme**. Choose the candidate ZIP containing the `Sakurairo/` folder. Confirm replacement of the installed theme.
 3. Clear the page cache and reload the site in a fresh browser tab. Release candidates share the header version `3.1.0`, so WordPress may show the same version on both sides. Use this upload procedure to replace an earlier candidate.
 

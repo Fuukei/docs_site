@@ -14,7 +14,7 @@ title: 其他设置
 
 #### 登录界面 Logo
 
-> 设置登录界面 Logo 图片 URL（登录表单顶部的logo）
+默认使用主题内置的 Sakura Orbit 标志。要更换登录表单上方的标志，请填写图片 URL。升级时会保留已有的自定义地址。
 
 #### 登录验证码 {#login-captcha}
 

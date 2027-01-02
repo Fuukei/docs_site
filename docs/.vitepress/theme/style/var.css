@@ -54,3 +54,62 @@
     opacity: 0.5;
     transform: translate(-50%, -50%) scale(0.5);
 }
+
+/* Keep the release banner at its native aspect ratio on both language homepages. */
+.sakurairo-home {
+    --vp-c-brand-1: #ad395c;
+}
+
+.dark .sakurairo-home {
+    --vp-c-brand-1: #f7b2c6;
+}
+
+.sakurairo-home .VPHero {
+    --vp-button-brand-bg: #ad395c;
+    --vp-button-brand-hover-bg: #922745;
+    --vp-button-brand-active-bg: #79263d;
+}
+
+.sakurairo-home .VPHero .image {
+    margin: 0 0 24px;
+}
+
+.sakurairo-home .VPHero .image-container {
+    width: min(100%, 560px);
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    transform: none;
+}
+
+.sakurairo-home .VPHero .image-src {
+    width: 100%;
+    max-width: none;
+    max-height: none;
+}
+
+@media (min-width: 960px) {
+    .sakurairo-home .VPHero .container {
+        align-items: center;
+        gap: 32px;
+    }
+
+    .sakurairo-home .VPHero .main {
+        flex: 0 0 48%;
+    }
+
+    .sakurairo-home .VPHero .image {
+        margin: 0;
+    }
+}
+
+/* Keep search accessible by icon when the menu and keyboard hint cannot both fit. */
+@media (min-width: 768px) and (max-width: 1099px) {
+    .VPNavBarSearch .DocSearch-Button-Placeholder,
+    .VPNavBarSearch .DocSearch-Button-Keys {
+        display: none;
+    }
+
+    .VPNavBarSearch .DocSearch-Search-Icon {
+        margin-right: 0;
+    }
+}

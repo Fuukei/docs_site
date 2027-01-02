@@ -6,9 +6,9 @@ title: About the Theme
 
 ## Version Info
 
-![](/about_theme/ver_info.png)
+![Logo and version numbers in the theme dashboard](/about_theme/ver_info.png)
 
-You can view the version logo and version number.
+This panel shows the logo, theme version and internal version. Several candidate builds can report `3.1.0`, so check the ZIP filename when switching builds.
 
 ## Update Related
 
@@ -46,7 +46,9 @@ You can choose **wafpro** or **jsDelivr** as the public CDN path for your theme.
 
 ### Visual Resource Path
 
-The directory structure of this link must match the structure provided by Fuukei’s public repository ([Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision)), otherwise, some resources may return 404. The default mirror source is provided by **UPYUN**.
+Version 3.1 defaults to `https://s.nmxc.ltd/sakurairo_vision/@3.1/`. If that directory is unavailable during the preview, you can temporarily use `https://s.nmxc.ltd/sakurairo_vision/@3.0/`.
+
+An upgrade keeps your custom base URL. If images still fail to load after you change it, check the separate URLs for loading indicators and the dashboard background. If you host a mirror, include the trailing `/` and copy the full [Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision) directory structure, including icons, backgrounds and emoji. Check the homepage and comments after switching.
 
 ::: tip Public visual paths provided by third parties (Provider - URL):
 

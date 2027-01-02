@@ -13,7 +13,7 @@ When enabled, applies the theme’s custom login design.
 ![](/others/login.png)
 
 #### Login Logo  
-> Enter the URL for the logo image displayed above the login form.
+The login form uses the bundled Sakura Orbit logo by default. Enter an image URL to change the logo above the form. Your custom URL stays in place on upgrade.
 
 #### Login CAPTCHA {#login-captcha}
 

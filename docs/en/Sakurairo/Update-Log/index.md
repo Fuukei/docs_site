@@ -6,10 +6,16 @@ title: Changelog
 
 ## 3.1.0 <Badge type="warning" text="Release candidate" />
 
-Read the [staging and upgrade guide](/en/first-step/upgrade-3-1/) before replacing a 3.0 installation.
+Read the [staging and upgrade guide](/en/first-step/upgrade-3-1/) before testing Haruhikage on a 3.0 installation.
+
+[Feature overview](/sakurairo/3.1/features-en.webp) · [Haruhikage poster](/sakurairo/3.1/poster-en.webp)
+
+Photos by Spenser Sembrat on Unsplash. [Cherry blossoms at the crossing](https://unsplash.com/photos/4Z4SvuZfzPQ) · [Passing train](https://unsplash.com/photos/UVUfxDQ2KQY)
 
 ### Reading and navigation
 
+- The default favicon and login logo now ship with the theme. Upgrading preserves custom image URLs and any custom [visual resource path](/en/Sakurairo/About-Theme/#visual-resource-path).
+- Fixed a font request that omitted Noto Sans SC and Fira Code. [Google Font Names](/en/Sakurairo/Global/#google-font-names) still accepts `|` between families.
 - [Search](/en/Sakurairo/Global/#site-search-options) has keyboard-accessible live suggestions, highlighted terms, counts and filters that can combine content types. The full results page shows ten items at a time.
 - [Archives](/en/Sakurairo/Templates/#archive-31) can show dates, categories or both. Existing Timearchive pages keep working. Upgrading refreshes older archive and statistics caches.
 - Dialogs return to their triggers as they close and respect reduced motion. PJAX restores each history entry’s scroll position and reports the current path and query to Baidu Analytics.

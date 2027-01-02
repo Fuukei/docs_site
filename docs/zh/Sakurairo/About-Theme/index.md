@@ -6,9 +6,9 @@ title: 关于主题
 
 ## 版本信息
 
-![](/about_theme/ver_info.png)
+![主题后台的版本标志和版本号](/about_theme/ver_info.png)
 
-可以查看版本 LOGO 和版本号
+在这里可以查看版本标志、主题版本号和内部版本号。多个候选包可能都显示 `3.1.0`，替换时请核对安装包文件名。
 
 ## 更新相关
 
@@ -45,7 +45,9 @@ title: 关于主题
 
 ### 视觉资源路径
 
-此链接目录结构需要与 Fuukei 官方提供的 （[Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision)） 公共仓库保持一致，否则可能会出现一些资源 404。默认采用 **又拍云** 提供的镜像源。
+3.1 默认使用 `https://s.nmxc.ltd/sakurairo_vision/@3.1/`。试用期间如果新版目录尚未就绪，可以暂时继续使用 `https://s.nmxc.ltd/sakurairo_vision/@3.0/`。
+
+升级时会保留自定义地址。单独配置过的加载图和后台背景也有各自的 URL。如果改完路径后仍有图片未加载，请一并检查这些设置。自建镜像请保留末尾的 `/`，按 [Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision) 的目录结构同步图标、背景、表情等全部资源。切换后请检查首页和评论区。
 
 ::: tip 第三方提供的公开视觉地址（提供方-地址）：
 

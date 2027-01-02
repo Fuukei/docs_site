@@ -5,10 +5,16 @@ title: 更新日志
 
 ## 3.1.0 <Badge type="warning" text="候选版" />
 
-从 3.0 系列升级前，请先阅读[测试站升级指南](/first-step/upgrade-3-1/)。
+「春日影」现处于候选阶段。从 3.0 系列升级前，请先阅读[测试站升级指南](/first-step/upgrade-3-1/)。
+
+[功能一览](/sakurairo/3.1/features-zh.webp) · [「春日影」海报](/sakurairo/3.1/poster-zh.webp)
+
+照片由 Spenser Sembrat 拍摄，来自 Unsplash 的[樱花道口](https://unsplash.com/photos/4Z4SvuZfzPQ)和[樱花列车](https://unsplash.com/photos/UVUfxDQ2KQY)。
 
 ### 阅读与导航
 
+- 站点图标与登录标志默认从主题本地加载。升级时保留自定义图片地址和自定义[视觉资源路径](/Sakurairo/About-Theme/#视觉资源路径)。
+- 修复了默认字体请求遗漏 Noto Sans SC 和 Fira Code 的问题。[Google 字体名称](/Sakurairo/Global/#google-字体名称)继续支持用 `|` 分隔多个字体。
 - [站内搜索](/Sakurairo/Global/#站内搜索设置)支持键盘切换实时搜索标签、关键词高亮、分类型计数和多选筛选。完整结果页每页显示十条。
 - [归档页](/Sakurairo/Templates/#archive-31)可单独显示时间归档、分类归档，或同时显示两者。兼容旧版时光归档模板，升级时会刷新旧版归档与统计缓存。
 - 弹窗关闭时沿原路径收回，并适配系统的减少动态效果设置。PJAX 按浏览历史恢复滚动位置，百度统计会记录当前路径和查询参数。
