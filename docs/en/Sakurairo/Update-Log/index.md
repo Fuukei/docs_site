@@ -6,6 +6,8 @@ title: Changelog
 
 ## 3.1.0 · Haruhikage
 
+**Updated** January 3, 2027
+
 Read the [staging and upgrade guide](/en/first-step/upgrade-3-1/) before upgrading a site running Sakurairo 3.0.
 
 [Feature overview](/sakurairo/3.1/features-en.webp) · [Haruhikage poster](/sakurairo/3.1/poster-en.webp)
@@ -14,29 +16,36 @@ Photos by Spenser Sembrat on Unsplash. [Cherry blossoms at the crossing](https:/
 
 ### Reading and navigation
 
-- The default favicon and login logo now ship with the theme. Upgrading preserves custom image URLs and any custom [visual resource path](/en/Sakurairo/About-Theme/#visual-resource-path).
-- Fixed a font request that omitted Noto Sans SC and Fira Code. [Google Font Names](/en/Sakurairo/Global/#google-font-names) still accepts `|` between families.
-- [Search](/en/Sakurairo/Global/#site-search-options) has keyboard-accessible live suggestions, highlighted terms, counts and filters that can combine content types. The full results page shows ten items at a time.
-- [Archives](/en/Sakurairo/Templates/#archive-31) can show dates, categories or both. Existing Timearchive pages keep working. Upgrading refreshes older archive and statistics caches.
-- Dialogs return to their triggers as they close and respect reduced motion. PJAX restores each history entry’s scroll position and reports the current path and query to Baidu Analytics.
-- The mobile footer no longer covers search results. Returning from an article restores your position near the end of the list.
-- The [random cover](/en/Sakurairo/Homepage/#cover-image-cache) reuses one request for display and caching, and manual changes bypass the cached image.
-- Native Gutenberg blocks share reading styles with the editor. Existing article links keep the author’s target choice, including links to sections of the same page.
+- [Search](/en/Sakurairo/Global/#site-search-options) shows live previews on desktop and mobile, highlights matching terms and counts results by content type. Use the keyboard to switch between types.
+- The full results page shows ten items at a time. Combine filters, move between pages or clear your selection. If nothing matches, the search box keeps your query so you can edit it in place.
+- [Archives](/en/Sakurairo/Templates/#archive-31) can show dates, categories or both. Year and category cards share a post list and totals. Existing Timearchive pages keep working. The first page load after an upgrade refreshes the old archive and statistics caches.
+- Headings, lists, tables, quotations, images and preformatted text now look consistent in the Gutenberg editor and on the site, including in dark mode and on narrow screens. Plain preformatted text no longer triggers code highlighting.
+- Search panels, menus, the table of contents and dialogs close toward the controls that opened them. Animations respect the system’s reduced motion setting.
+- PJAX restores the scroll position of each history entry when you go back or forward, including near the end of a list. The mobile footer no longer covers search results. Baidu Analytics receives the current page path and query.
+- Links retain the author’s choice of where to open. Links to sections of the same page can stay in the current tab.
 
 ### Publishing
 
-- [15 editor blocks cover 18 shortcodes](/en/Sakurairo/Short-Code/). GitHub cards support custom cache durations. Existing callouts, ShowCards and conversations remain editable. Collapsible sections also work on WordPress 7.0.
-- [Shuoshuo](/en/Sakurairo/Templates/#shuoshuo) has a dedicated timeline, Quick Post, bulk management and an optional navigation shortcut. Avatars follow each post’s author.
-- The [footer player](/en/Sakurairo/Global/#local-library) can read a local audio library, artwork, lyrics and an optional `playlist.json`.
-- [AI annotations](/en/Sakurairo/AI-Annotations/) preserve existing data when a response is incomplete. A truncated section can be retried in two smaller parts.
+- [15 Gutenberg blocks cover 18 shortcodes](/en/Sakurairo/Short-Code/). GitHub cards support custom cache durations. Existing callouts, ShowCards and conversations remain editable.
+- Collapsible sections, timelines, progress bars, videos and shortcode examples render more reliably. Collapsible sections also work on WordPress 7.0.
+- [Shuoshuo](/en/Sakurairo/Templates/#shuoshuo) supports Quick Post, multiple images and bulk management. Browse the dedicated timeline by month. Each post shows its author’s avatar. An optional shortcut in the avatar menu lets users with publishing permission start a post.
+- If an [AI annotation](/en/Sakurairo/AI-Annotations/) response is truncated, the theme retries that section once in two smaller parts. Only a complete result replaces existing annotations.
+- The [APlayer footer player](/en/Sakurairo/Global/#local-library) supports local audio files, cover art and lyrics. An optional `playlist.json` file sets the tracks and playback order.
 
 ### Comments and maintenance
 
-- [Comment uploads](/en/Sakurairo/Pages/#image-upload-in-comments) support S.EE and Lsky Pro V2. Enter a new S.EE key to replace SM.MS. Lsky Pro stays on V1 unless you choose V2.
-- Vaptcha now uses V4 and a language selector. Comment levels use approved comments. Private comment text stays out of live suggestions.
-- Friend-link groups with no priority remain visible. Homepage counts refresh after bookmark edits and comment moderation. Formatted view counts add up correctly.
-- Pagination fixes cover the Shuoshuo timeline, Bangumi lists and the dark-mode loading indicator.
-- Added translations for the public theme, Theme Options and the Customizer. See [display language](/en/Sakurairo/Preliminary/#language) for site and profile settings.
+- [Comment uploads](/en/Sakurairo/Pages/#image-upload-in-comments) support S.EE and Lsky Pro V2. Former SM.MS users need a new S.EE key. Lsky Pro stays on V1 unless you select V2. Batch uploads retain selection order. You can retry a failed upload and select the same file again.
+- Privacy settings, verification steps and sign-in options have been updated. Comment levels count approved comments, and live suggestions omit private comment text. Vaptcha now uses V4 with a language selector.
+- Friend-link groups without a priority remain visible. Homepage statistics refresh after bookmark edits and comment moderation. View totals use the underlying numbers.
+- Fixes cover pagination in the Shuoshuo timeline and Bangumi lists, loading placeholders in dark mode and switching between social icons.
+- Updated translations for the public theme, Theme Options and the Customizer. French navigation, achievement and image upload messages now recognize the WordPress locale. The friend-link form provides feedback in English and French. See [display language](/en/Sakurairo/Preliminary/#language).
+
+### Artwork and resources
+
+- The theme has a new handwritten wordmark, train banner and favicon. The dashboard and project overview use the 3.1 logo. The default favicon and login logo load from the theme itself.
+- Upgrades move the official [visual resource path](/en/Sakurairo/About-Theme/#visual-resource-path) to 3.1 and preserve custom mirrors and image URLs.
+- Fixed a font request that omitted Noto Sans SC and Fira Code. [Google Font Names](/en/Sakurairo/Global/#google-font-names) still accepts `|` between families.
+- The [random cover](/en/Sakurairo/Homepage/#cover-image-cache) uses one request for display and caching on the first visit. Manual changes bypass the cached image.
 
 ## 3.0.4  
 
