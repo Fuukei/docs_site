@@ -2,7 +2,7 @@
 title: 短代码
 ---
 
-# 短代码 <Badge type="warning" text="3.1 RC" />
+# 短代码 <Badge type="tip" text="3.1" />
 
 在 WordPress 区块插入器中搜索 **Sakurairo**。主题提供 15 个区块，对应 18 个短代码名称。选中**提示块**后，可通过工具栏切换下方四种提示类型。
 

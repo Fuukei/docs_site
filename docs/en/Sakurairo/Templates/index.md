@@ -2,7 +2,7 @@
 title: Templates
 ---
 
-# Templates <Badge type="warning" text="3.1 RC" />
+# Templates <Badge type="tip" text="3.1" />
 
 This theme offers several page templates. To use one, create a new page in **Dashboard → Pages**, then under **Page Attributes** select your desired template:
 

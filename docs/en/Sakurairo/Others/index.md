@@ -2,7 +2,7 @@
 title: Other Options
 ---
 
-# Other Options <Badge type="warning" text="3.1 RC" />
+# Other Options <Badge type="tip" text="3.1" />
 
 ## Login Screen & Dashboard
 

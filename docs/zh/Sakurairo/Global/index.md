@@ -1,7 +1,7 @@
 ---
 title: 全局设置
 ---
-# 全局设置 <Badge type="warning" text="3.1 RC" />
+# 全局设置 <Badge type="tip" text="3.1" />
 
 ## 外观设置
 

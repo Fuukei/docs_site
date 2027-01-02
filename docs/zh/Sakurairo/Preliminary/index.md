@@ -2,7 +2,7 @@
 title: 初步设置
 ---
 
-# 初步设置 <Badge type="warning" text="3.1 RC" />
+# 初步设置 <Badge type="tip" text="3.1" />
 
 ::: tip 参与交流
 [QQ 群：784229925](https://jq.qq.com/?_wv=1027&k=U5UJjRik) & [Telegram 群:fksakurairo](https://t.me/fksakurairo)

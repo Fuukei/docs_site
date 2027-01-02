@@ -2,7 +2,7 @@
 title: 文章注释
 ---
 
-# 文章注释 <Badge type="warning" text="3.1 RC" />
+# 文章注释 <Badge type="tip" text="3.1" />
 
 你可以从`后台——文章——文章注释管理`进入此页面。
 

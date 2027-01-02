@@ -4,9 +4,9 @@ title: Changelog
 
 # Changelog <Badge type="tip" text="By Kanochan, AstroNomen, nicocat"/>
 
-## 3.1.0 <Badge type="warning" text="Release candidate" />
+## 3.1.0 · Haruhikage
 
-Read the [staging and upgrade guide](/en/first-step/upgrade-3-1/) before testing Haruhikage on a 3.0 installation.
+Read the [staging and upgrade guide](/en/first-step/upgrade-3-1/) before upgrading a site running Sakurairo 3.0.
 
 [Feature overview](/sakurairo/3.1/features-en.webp) · [Haruhikage poster](/sakurairo/3.1/poster-en.webp)
 

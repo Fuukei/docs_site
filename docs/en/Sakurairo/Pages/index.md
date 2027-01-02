@@ -2,7 +2,7 @@
 title: Page Options
 ---
 
-# Page Options <Badge type="warning" text="3.1 RC" />
+# Page Options <Badge type="tip" text="3.1" />
 
 ## General Options
 

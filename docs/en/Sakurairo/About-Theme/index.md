@@ -2,13 +2,13 @@
 title: About the Theme
 ---
 
-# About the Theme <Badge type="warning" text="3.1 RC" />
+# About the Theme <Badge type="tip" text="3.1" />
 
 ## Version Info
 
 ![Logo and version numbers in the theme dashboard](/about_theme/ver_info-en.png)
 
-This panel shows the logo, theme version and internal version. Several candidate builds can report `3.1.0`, so check the ZIP filename when switching builds.
+This panel shows the logo, theme version and internal version. If you installed a 3.1 release candidate, check the ZIP filename. Both builds may show `3.1.0`.
 
 ## Update Related
 
@@ -24,7 +24,7 @@ You can check and update the theme directly from the WordPress dashboard.
 
 ## Resource Control
 
-For [3.1 candidate testing](/en/first-step/upgrade-3-1/), enable local delivery of both key and other frontend resources. If scripts or styles still look outdated, clear the page and browser caches. The visual resource base path is a separate setting.
+If the CDN is missing files after you [upgrade to 3.1](/en/first-step/upgrade-3-1/), temporarily enable both local resource options below. If scripts or styles still look outdated, clear the page and browser caches. The visual resource base path is a separate setting.
 
 ### Provide Key Frontend Resources Locally
 
@@ -46,7 +46,7 @@ You can choose **wafpro** or **jsDelivr** as the public CDN path for your theme.
 
 ### Visual Resource Path
 
-Version 3.1 defaults to `https://s.nmxc.ltd/sakurairo_vision/@3.1/`. If that directory is unavailable during the preview, you can temporarily use `https://s.nmxc.ltd/sakurairo_vision/@3.0/`.
+Version 3.1 defaults to `https://s.nmxc.ltd/sakurairo_vision/@3.1/`. If that directory is unavailable, you can temporarily use `https://s.nmxc.ltd/sakurairo_vision/@3.0/`.
 
 An upgrade keeps your custom base URL. If images still fail to load after you change it, check the separate URLs for loading indicators and the dashboard background. If you host a mirror, include the trailing `/` and copy the full [Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision) directory structure, including icons, backgrounds and emoji. Check the homepage and comments after switching.
 

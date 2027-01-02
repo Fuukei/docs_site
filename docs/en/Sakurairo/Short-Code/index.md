@@ -2,7 +2,7 @@
 title: Shortcodes
 ---
 
-# Shortcodes <Badge type="warning" text="3.1 RC" />
+# Shortcodes <Badge type="tip" text="3.1" />
 
 Search for **Sakurairo** in the WordPress block inserter. The theme supplies 15 blocks for 18 shortcode names. The **Callout Block** toolbar lets you choose any of the four notice styles below.
 

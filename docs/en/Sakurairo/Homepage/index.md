@@ -2,7 +2,7 @@
 title: Homepage Options
 ---
 
-# Homepage Options <Badge type="warning" text="3.1 RC" />
+# Homepage Options <Badge type="tip" text="3.1" />
 
 ## Cover Options
 

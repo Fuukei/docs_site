@@ -2,7 +2,7 @@
 title: Global Options
 ---
 
-# Global Options <Badge type="warning" text="3.1 RC" />
+# Global Options <Badge type="tip" text="3.1" />
 
 ## Appearance Options
 

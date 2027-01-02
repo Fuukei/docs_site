@@ -2,7 +2,7 @@
 title: Getting Started
 ---
 
-# Getting Started <Badge type="warning" text="3.1 RC" />
+# Getting Started <Badge type="tip" text="3.1" />
 
 ::: tip Join the Community  
 [QQ Group: 784229925](https://jq.qq.com/?_wv=1027&k=U5UJjRik) & [Telegram: fksakurairo](https://t.me/fksakurairo)  

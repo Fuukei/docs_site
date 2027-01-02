@@ -8,7 +8,7 @@ title: 安装主题
 
 Sakurairo 3.1 需要 WordPress 6.0 及以上版本和 PHP 8.0 及以上版本。请确认 PHP 已启用 GD、mbstring、cURL 和 OpenSSL 扩展，供图片处理、文本处理及外部服务使用。
 
-已经在使用 Sakurairo？请参阅 [3.1 升级指南](/first-step/upgrade-3-1/)，备份设置并在测试站验证候选版。
+已经在使用 Sakurairo？请参阅 [3.1 升级指南](/first-step/upgrade-3-1/)，先备份设置，再在测试站验证升级效果。
 
 ## 上传并启用主题
 

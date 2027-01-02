@@ -1,7 +1,7 @@
 ---
 title: 主页设置
 ---
-# 主页设置 <Badge type="warning" text="3.1 RC" />
+# 主页设置 <Badge type="tip" text="3.1" />
 
 ## 封面设置
 

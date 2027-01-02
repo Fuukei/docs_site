@@ -2,9 +2,9 @@
 title: Upgrading to Sakurairo 3.1
 ---
 
-# Upgrading to Sakurairo 3.1 <Badge type="warning" text="Release candidate" />
+# Upgrading to Sakurairo 3.1
 
-Try the Haruhikage release candidate on a staging copy of your site. The [3.1 changelog](/en/Sakurairo/Update-Log/) lists the changes.
+Test the upgrade on a staging copy of your site. The [3.1 changelog](/en/Sakurairo/Update-Log/) lists the changes.
 
 ## Before replacing the theme
 
@@ -20,17 +20,17 @@ Try the Haruhikage release candidate on a staging copy of your site. The [3.1 ch
 | Vaptcha | Check **Vaptcha Language** under **Other Options → Login Screen and Dashboard Related Options**. V4 replaces the scene selector with a language choice. Test sign-in in a separate browser window. |
 | AI annotations | Generation can make two extra requests per truncated segment. A failed attempt leaves saved annotations intact. [Annotation settings](/en/Sakurairo/AI-Annotations/) |
 
-## Install the candidate
+## Replace the theme
 
-1. Enable both local resource options under **About the Theme → Resource Control**. The preview uses versioned URLs and files may be missing from public CDNs. If icons or emoji still fail to load, check the separate [visual resource path](/en/Sakurairo/About-Theme/#visual-resource-path).
-2. Go to **Appearance → Themes → Add New → Upload Theme**. Choose the candidate ZIP containing the `Sakurairo/` folder. Confirm replacement of the installed theme.
-3. Clear the page cache and reload the site in a fresh browser tab. Release candidates share the header version `3.1.0`, so WordPress may show the same version on both sides. Use this upload procedure to replace an earlier candidate.
+1. If your CDN does not yet have the 3.1 files, enable both local resource options under **About the Theme → Resource Control**. If icons or emoji still fail to load, check the separate [visual resource path](/en/Sakurairo/About-Theme/#visual-resource-path).
+2. Go to **Appearance → Themes → Add New → Upload Theme**. Choose the theme ZIP containing the `Sakurairo/` folder. Confirm replacement of the installed theme.
+3. Clear the page and browser caches and reload the site. If your release candidate already shows `3.1.0`, WordPress may skip the update notice. Use the manual replacement procedure above.
 
 ## Check the result
 
 - **Archives.** Compare your existing page with the [archive settings](/en/Sakurairo/Templates/#archive-31). If a year or category looks stale, use **Refresh Archive** as an administrator. Check your friend-link groups and homepage totals too.
 - **Search.** Search for a published page as an administrator and again while signed out. Page visibility depends on **Only administrators can search pages**. Try the filters and the second results page.
-- **Navigation.** With PJAX on, open an article from halfway down the homepage. Use Back and Forward to check that each page returns to its own scroll position.
+- **Navigation.** With PJAX on, open an article from halfway down the homepage. Use Back and Forward to check the scroll position on each page. Repeat with the last search result.
 - **Editor.** Preview a post containing old cards or callouts before saving. You can keep existing blocks or [transform them individually](/en/Sakurairo/Short-Code/).
 - **Comments.** If you have upload permission, attach a test image twice and check the previews before submitting.
 

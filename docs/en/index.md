@@ -2,11 +2,11 @@
 layout: home
 pageClass: sakurairo-home
 title: Home
-description: Try the Sakurairo 3.1 release candidate on a staging site. Learn how to upgrade your WordPress theme, find posts and use the block editor.
+description: Learn how to upgrade to Sakurairo 3.1, find posts and use the WordPress block editor.
 
 hero:
   text: Sakurairo 3.1
-  tagline: Haruhikage release candidate guide
+  tagline: Haruhikage user guide
   image:
     src: /sakurairo/3.1/banner.webp
     alt: A train passing under cherry blossoms with the title Haruhikage on its window

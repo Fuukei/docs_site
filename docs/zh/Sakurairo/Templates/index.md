@@ -2,7 +2,7 @@
 title: 模版
 ---
 
-# 模板 <Badge type="warning" text="3.1 RC" />
+# 模板 <Badge type="tip" text="3.1" />
 
 本主题目前提供多种页面模板，您可以在 WordPress 后台菜单的 “页面” 选项中新建页面，并在页面属性中选择您想要的模板来使用：
 

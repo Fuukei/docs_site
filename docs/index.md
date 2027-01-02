@@ -2,11 +2,11 @@
 layout: home
 pageClass: sakurairo-home
 title: 主页
-description: 试用 Sakurairo 3.1「春日影」候选版，了解如何升级 WordPress 主题、查找文章和使用区块编辑器。
+description: 了解如何升级到 Sakurairo 3.1「春日影」、查找文章和使用区块编辑器。
 
 hero:
   text: Sakurairo 3.1
-  tagline: 「春日影」候选版使用指南
+  tagline: 「春日影」使用指南
   image:
     src: /sakurairo/3.1/banner.webp
     alt: 樱花树下的列车，车窗上写着「春日影」

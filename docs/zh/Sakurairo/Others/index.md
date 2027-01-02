@@ -1,7 +1,7 @@
 ---
 title: 其他设置
 ---
-# 其他设置 <Badge type="warning" text="3.1 RC" />
+# 其他设置 <Badge type="tip" text="3.1" />
 
 ## 登录界面和仪表盘相关设置
 

@@ -2,7 +2,7 @@
 title: 页面设置
 ---
 
-# 页面设置 <Badge type="warning" text="3.1 RC" />
+# 页面设置 <Badge type="tip" text="3.1" />
 
 ## 综合设置
 

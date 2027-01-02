@@ -3,9 +3,9 @@ title: 更新日志
 ---
 # 更新日志 <Badge type="tip" text="By Kanochan, AstroNomen, nicocat"/>  
 
-## 3.1.0 <Badge type="warning" text="候选版" />
+## 3.1.0「春日影」
 
-「春日影」现处于候选阶段。从 3.0 系列升级前，请先阅读[测试站升级指南](/first-step/upgrade-3-1/)。
+从 3.0 系列升级前，请先阅读[升级指南](/first-step/upgrade-3-1/)，在测试站验证现有设置。
 
 [功能一览](/sakurairo/3.1/features-zh.webp) · [「春日影」海报](/sakurairo/3.1/poster-zh.webp)
 

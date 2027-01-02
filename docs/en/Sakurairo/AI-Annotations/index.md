@@ -2,7 +2,7 @@
 title: Article Annotations
 ---
 
-# Article Annotations <Badge type="warning" text="3.1 RC" />
+# Article Annotations <Badge type="tip" text="3.1" />
 
 You can access this page from `Dashboard → Posts → Article Annotations Management`.
 
