@@ -1,0 +1,1 @@
+const t="/templates/tampletes.png",s="/templates/temp.png",p="/templates/fl_cate.png",e="/templates/flinks.png",a="/templates/cookie.png",o="/templates/fav_demo.png";export{t as _,s as a,p as b,e as c,a as d,o as e};
