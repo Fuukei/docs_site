@@ -19,6 +19,8 @@ Photos by Spenser Sembrat on Unsplash. [Cherry blossoms at the crossing](https:/
 - [Search](/en/Sakurairo/Global/#site-search-options) has keyboard-accessible live suggestions, highlighted terms, counts and filters that can combine content types. The full results page shows ten items at a time.
 - [Archives](/en/Sakurairo/Templates/#archive-31) can show dates, categories or both. Existing Timearchive pages keep working. Upgrading refreshes older archive and statistics caches.
 - Dialogs return to their triggers as they close and respect reduced motion. PJAX restores each history entry’s scroll position and reports the current path and query to Baidu Analytics.
+- The mobile footer no longer covers search results. Returning from an article restores your position near the end of the list.
+- The [random cover](/en/Sakurairo/Homepage/#cover-image-cache) reuses one request for display and caching, and manual changes bypass the cached image.
 - Native Gutenberg blocks share reading styles with the editor. Existing article links keep the author’s target choice, including links to sections of the same page.
 
 ### Publishing
@@ -34,6 +36,7 @@ Photos by Spenser Sembrat on Unsplash. [Cherry blossoms at the crossing](https:/
 - Vaptcha now uses V4 and a language selector. Comment levels use approved comments. Private comment text stays out of live suggestions.
 - Friend-link groups with no priority remain visible. Homepage counts refresh after bookmark edits and comment moderation. Formatted view counts add up correctly.
 - Pagination fixes cover the Shuoshuo timeline, Bangumi lists and the dark-mode loading indicator.
+- Added translations for the public theme, Theme Options and the Customizer. See [display language](/en/Sakurairo/Preliminary/#language) for site and profile settings.
 
 ## 3.0.4  
 

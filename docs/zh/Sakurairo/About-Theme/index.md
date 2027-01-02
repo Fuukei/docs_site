@@ -41,17 +41,23 @@ title: 关于主题
 ### 公共 CDN 路径
 
 ![](/about_theme/public_cdn.png)
-您可以选择 **wafpro** 或者 **jsDelivr** 作为您主题的公共 CDN 路径
+
+可选择 **WAFPRO** 或 **jsDelivr**。主题会在路径中加入完整版本号。例如，3.1.0 在 WAFPRO 上使用 `sakurairo/@3.1.0/`，其中包括 `style.css`、`css/` 和 `js/`。如果开启 PJAX 后站内跳转异常，请确认镜像已同步整个 `js/` 目录，包括按需加载的脚本。
 
 ### 视觉资源路径
 
-3.1 默认使用 `https://s.nmxc.ltd/sakurairo_vision/@3.1/`。如果新版目录尚未就绪，可以暂时继续使用 `https://s.nmxc.ltd/sakurairo_vision/@3.0/`。
+视觉资源按系列版本存放。主题 3.1.0 默认使用 `https://s.nmxc.ltd/sakurairo_vision/@3.1/`。如果新版目录尚未就绪，可以暂时继续使用 `https://s.nmxc.ltd/sakurairo_vision/@3.0/`。
 
-升级时会保留自定义地址。单独配置过的加载图和后台背景也有各自的 URL。如果改完路径后仍有图片未加载，请一并检查这些设置。自建镜像请保留末尾的 `/`，按 [Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision) 的目录结构同步图标、背景、表情等全部资源。切换后请检查首页和评论区。
+升级会迁移旧版官方默认值，保留自定义镜像和图片地址。使用自建镜像时，请先按 [Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision) 的目录结构同步资源，再填写以 `/` 结尾的目录地址。
 
-::: tip 第三方提供的公开视觉地址（提供方-地址）：
+切换后检查首页社交图标、评论表情和后台背景。如果仍有图片未加载，请检查加载图、背景等单独保存的 URL。
 
-- 筱烷：[https://cdn.nyat.icu/sakurairo_vision/@2.7/](https://cdn.nyat.icu/sakurairo_vision/@2.7/)
+::: tip 第三方视觉资源镜像
+
+筱烷的 3.1 镜像为 `https://cdn.nyat.icu/sakurairo_vision/@3.1/`。
+
+以下地址用于旧版或定制资源，切换前请确认所需文件齐全。
+
 - 小七：[https://iro.yateam.cc/2.5/](https://iro.yateam.cc/2.5/)
 - 小智：[https://api.kuroko.cn/sakurairo_vision/@2.7/](https://api.kuroko.cn/sakurairo_vision/@2.7/)
 - 小智（原神特供版）：[https://api.kuroko.cn/Sakurairo_Vision_Genshin/](https://api.kuroko.cn/Sakurairo_Vision_Genshin/)
@@ -59,7 +65,7 @@ title: 关于主题
 
 如使用 `原神特供版` 需要在 `主页设置 → 封面社交区域设置` 中，将 `社交网络图标` 更换为`珊瑚朱色` 
 
-若使用主题版本大于等于2.7，则将 `社交网络图标` 更换为`扁平多彩` 
+使用其他旧版镜像时，请检查所选图标样式是否存在于镜像的 `display_icon/` 目录中。
 :::
 
 ## 隐私信息

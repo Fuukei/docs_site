@@ -68,6 +68,8 @@ title: 其他设置
 
 ⚠ 注意：上述颜色设置只对图中Sakurairo🌸界面配色方案生效
 
+<span id="ChatGPT设置"></span>
+
 ## ChatGPT设置
 
 ⚠ 注意：如果不了解本功能请勿开启，相关问题不予解答

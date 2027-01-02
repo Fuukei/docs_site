@@ -42,17 +42,22 @@ If disabled, third-party dependencies bundled with the theme scripts will be loa
 
 ![](/about_theme/public_cdn.png)
 
-You can choose **wafpro** or **jsDelivr** as the public CDN path for your theme.
+Choose **WAFPRO** or **jsDelivr**. The theme appends its full version to the path. For example, WAFPRO serves 3.1.0 from `sakurairo/@3.1.0/`, including `style.css`, `css/` and `js/`. If PJAX navigation fails, check that the mirror has the entire `js/` directory, including scripts loaded on demand.
 
 ### Visual Resource Path
 
-Version 3.1 defaults to `https://s.nmxc.ltd/sakurairo_vision/@3.1/`. If that directory is unavailable, you can temporarily use `https://s.nmxc.ltd/sakurairo_vision/@3.0/`.
+Visual resources use the series version. Theme 3.1.0 defaults to `https://s.nmxc.ltd/sakurairo_vision/@3.1/`. If that directory is unavailable, you can temporarily use `https://s.nmxc.ltd/sakurairo_vision/@3.0/`.
 
-An upgrade keeps your custom base URL. If images still fail to load after you change it, check the separate URLs for loading indicators and the dashboard background. If you host a mirror, include the trailing `/` and copy the full [Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision) directory structure, including icons, backgrounds and emoji. Check the homepage and comments after switching.
+An upgrade migrates older official defaults and keeps custom mirrors and image URLs. For a self-hosted mirror, copy the complete [Sakurairo Vision](https://github.com/Fuukei/Sakurairo_Vision) directory structure before entering the base URL with a trailing `/`.
 
-::: tip Public visual paths provided by third parties (Provider - URL):
+After switching, check the social icons on your homepage, comment emoji and the dashboard background. If images are missing, check the separate URLs saved for loading indicators and backgrounds.
 
-- Xiaowan: [https://cdn.nyat.icu/sakurairo_vision/@2.7/](https://cdn.nyat.icu/sakurairo_vision/@2.7/)
+::: tip Third-party mirrors
+
+Xiaowan’s 3.1 mirror is `https://cdn.nyat.icu/sakurairo_vision/@3.1/`.
+
+These older or customized mirrors may have different files. Check that they include the assets you use before switching.
+
 - Xiaoqi: [https://iro.yateam.cc/2.5/](https://iro.yateam.cc/2.5/)
 - Xiaozhi: [https://api.kuroko.cn/sakurairo_vision/@2.7/](https://api.kuroko.cn/sakurairo_vision/@2.7/)
 - Xiaozhi (Genshin Special Edition): [https://api.kuroko.cn/Sakurairo_Vision_Genshin/](https://api.kuroko.cn/Sakurairo_Vision_Genshin/)
@@ -60,7 +65,7 @@ An upgrade keeps your custom base URL. If images still fail to load after you ch
 
 If you use the **Genshin Special Edition**, go to `Homepage Options → Cover Social Section Options` and change the `Social Icon Style` to **Coral Vermilion**.
 
-For theme versions **2.7 and above**, set the `Social Icon Style` to **Flat Colorful**.
+For other older mirrors, check that your chosen icon style exists in the mirror’s `display_icon/` directory.
 :::
 
 ## Privacy Information

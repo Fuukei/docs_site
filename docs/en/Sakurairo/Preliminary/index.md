@@ -12,6 +12,12 @@ title: Getting Started
 > The theme supports live preview in the WordPress Customizer.  
 > Go to **Appearance → Customize** to see your changes instantly on the homepage.
 
+## Display language {#language}
+
+For visitors, choose **Settings → General → Site Language** in WordPress. When you sign in, Sakurairo uses the language in **Users → Profile → Language**. Choose **Site Default** to follow the site setting. Check the homepage in a signed-out window to see what visitors see.
+
+The public theme includes Simplified Chinese, Traditional Chinese, Japanese and French (France) translations. Theme Options and the Customizer include Simplified Chinese, Traditional Chinese and Japanese. Untranslated labels use the original text. Changing the language leaves your posts, menu labels and custom text unchanged.
+
 ## Personal Avatar
 
 Upload or enter the URL of your avatar image. This will be used for:

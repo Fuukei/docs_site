@@ -12,7 +12,7 @@ Already using Sakurairo? Follow the [3.1 upgrade guide](/en/first-step/upgrade-3
 
 ## Upload and Activate the Theme
 
-The 3.1 installation ZIP contains the `Sakurairo/` folder. Upload it directly.
+Check the version on [GitHub Releases](https://github.com/mirai-mamori/Sakurairo/releases) and download the theme package for that version. For 3.1.0, upload `Sakurairo-3.1.0.zip` directly. It contains the `Sakurairo/` folder.
 
 ![Dashboard - Appearance](https://s.nmxc.ltd/sakurairo_wiki/help/1.png)
 
@@ -32,4 +32,4 @@ In the upload section, choose the **Sakurairo** theme ZIP file to install.
 
 ![Dashboard - Activate](https://s.nmxc.ltd/sakurairo_wiki/help/5.png)
 
-After the installation completes, click **Activate** to enable the theme.
+When the installation finishes, click **Activate**. To change the language visitors see, follow the [display language guide](/en/Sakurairo/Preliminary/#language).

@@ -12,7 +12,7 @@ Sakurairo 3.1 需要 WordPress 6.0 及以上版本和 PHP 8.0 及以上版本。
 
 ## 上传并启用主题
 
-3.1 安装包已包含 `Sakurairo/` 文件夹，请直接上传 ZIP 文件。
+在 [GitHub Releases](https://github.com/mirai-mamori/Sakurairo/releases) 中核对目标版本，下载该版本的主题安装包。3.1.0 的安装包名为 `Sakurairo-3.1.0.zip`，内含 `Sakurairo/` 文件夹。请直接上传这个 ZIP 文件。
 
 ![仪表盘-外观](https://s.nmxc.ltd/sakurairo_wiki/help/1.png)
 
@@ -28,8 +28,8 @@ Sakurairo 3.1 需要 WordPress 6.0 及以上版本和 PHP 8.0 及以上版本。
 
 ![仪表盘-选择主题上传](https://s.nmxc.ltd/sakurairo_wiki/help/4.png)
 
-然后的 上传主题 中，选中 桜いろ 主题安装
+选择主题安装包，点击**现在安装**。
 
 ![仪表盘-启用主题](https://s.nmxc.ltd/sakurairo_wiki/help/5.png)
 
-安装之后，启用主题
+安装完成后，点击**启用**。需要调整前台语言时，请参阅[显示语言](/Sakurairo/Preliminary/#language)。

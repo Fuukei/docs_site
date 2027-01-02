@@ -109,10 +109,10 @@ By default the theme uses external random image APIs. To use your local library,
   - [Kuroko API (mobile)](https://api.kuroko.cn/rand/ecy-img/pe.php)
 
 ### Cover Image Cache  
-Enable local caching of the first random cover image to speed up initial load. (Default: on)  
+Enabled by default. On the first visit, the browser displays and caches the same image. On later visits, it shows the cached cover first and refreshes the cache in the background. Choosing the previous or next cover requests a fresh image.
 
 ::: warning
-Requires the cover API to support CORS.
+For a cover API on another origin, caching requires CORS support. If the API does not allow cross-origin requests, the theme still tries to display the image directly.
 :::
 
 ### Unified Cover & Background  
